@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- UPDATE: Change title to match your project -->
+  <!-- UPDATE: Change title to match your project -->
+  <title>PROJ-001 — Model Rocket Avionics | Dylan Peters</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/project.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav scrolled" id="nav">
+    <a href="../index.html" class="nav-logo">
+      <span class="nav-bracket">[</span>
+      <span class="nav-name">DYLAN PETERS</span>
+      <span class="nav-bracket">]</span>
+    </a>
+    <div class="nav-links">
+      <a href="../index.html#projects">PROJECTS</a>
+      <a href="../index.html#about">ABOUT</a>
+    </div>
+  </nav>
+
+  <!-- PROJECT HEADER -->
+  <!-- UPDATE: Edit code, category (aerospace/audio), title, subtitle, and specs -->
+  <section class="proj-header">
+    <div class="proj-header-inner">
+      <a href="../index.html" class="back-link">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+          <path d="M8 2L2 8L8 14M2 8H14" stroke="currentColor" stroke-width="1.5" />
+        </svg>
+        ALL PROJECTS
+      </a>
+
+      <div class="proj-meta-row">
+        <!-- UPDATE: Change PROJ-00X number -->
+        <span class="proj-code">PROJ-001</span>
+        <!-- UPDATE: Use cat-aerospace or cat-audio class + label -->
+        <span class="card-category cat-aerospace">AEROSPACE</span>
+      </div>
+
+      <!-- UPDATE: Your project title -->
+      <h1 class="proj-title">Model Rocket<br />Avionics</h1>
+
+      <!-- UPDATE: One-sentence summary -->
+      <p class="proj-subtitle">
+        Custom flight computer with barometric altimeter, 6-DOF IMU, and onboard
+        SD card data logging designed for high-power rocketry certification flights.
+      </p>
+
+      <div class="proj-specs-row">
+        <!-- UPDATE: Status, category, year -->
+        <div class="proj-spec">
+          <span class="spec-label">Status</span>
+          <span class="spec-value">Complete</span>
+        </div>
+        <div class="proj-spec">
+          <span class="spec-label">Category</span>
+          <span class="spec-value">Aerospace / PCB</span>
+        </div>
+        <div class="proj-spec">
+          <span class="spec-label">Year</span>
+          <span class="spec-value">2024</span>
+        </div>
+        <div class="proj-spec">
+          <span class="spec-label">Role</span>
+          <span class="spec-value">Design & Build</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HERO IMAGE -->
+  <!-- UPDATE: Replace data-type="aerospace" with data-type="audio" if needed.
+       To use a real image: remove the div below and replace with:
+       <img src="../images/proj-001-hero.jpg" alt="..." style="width:100%;height:460px;object-fit:cover;" /> -->
+  <div class="proj-hero-img" data-type="aerospace">
+    <span class="proj-hero-placeholder-label">[ HERO IMAGE — REPLACE WITH YOUR PHOTO ]</span>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <div class="proj-content">
+
+    <!-- 01 — OVERVIEW -->
+    <section class="proj-section">
+      <div class="proj-section-label">// 01 — OVERVIEW</div>
+      <div class="proj-section-body">
+
+        <!-- UPDATE: Replace placeholder text with your project description -->
+        <div class="proj-text">
+          <p class="placeholder-note">
+            Replace this section with your project description. Explain the motivation
+            behind the project, the goals you were trying to achieve, and the overall
+            design approach.
+          </p>
+          <p class="placeholder-note">
+            Add more detail about the design constraints, key decisions, and any
+            interesting challenges you encountered during the build.
+          </p>
+          <p class="placeholder-note">
+            Wrap up with results — did it work as intended? What would you change
+            if you built it again? What did you learn?
+          </p>
+        </div>
+
+        <!-- UPDATE: Fill in your actual specs -->
+        <div class="proj-specs-box">
+          <div class="specs-title">SPECIFICATIONS</div>
+          <table class="specs-table">
+            <tr>
+              <td class="spec-key">Microcontroller</td>
+              <td class="spec-val">STM32F4</td>
+            </tr>
+            <tr>
+              <td class="spec-key">Barometric Sensor</td>
+              <td class="spec-val">BMP388</td>
+            </tr>
+            <tr>
+              <td class="spec-key">IMU</td>
+              <td class="spec-val">ICM-42688-P</td>
+            </tr>
+            <tr>
+              <td class="spec-key">Data Storage</td>
+              <td class="spec-val">MicroSD (SPI)</td>
+            </tr>
+            <tr>
+              <td class="spec-key">Supply</td>
+              <td class="spec-val">3.7V LiPo</td>
+            </tr>
+            <tr>
+              <td class="spec-key">Board Size</td>
+              <td class="spec-val">54 × 24 mm</td>
+            </tr>
+            <tr>
+              <td class="spec-key">Layers</td>
+              <td class="spec-val">2-layer PCB</td>
+            </tr>
+          </table>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 02 — GALLERY -->
+    <section class="proj-section">
+      <div class="proj-section-label">// 02 — GALLERY</div>
+
+      <div class="gallery-tabs">
+        <button class="gallery-tab is-active" data-tab="final">FINAL</button>
+        <button class="gallery-tab" data-tab="build">BUILD PROCESS</button>
+      </div>
+
+      <!-- UPDATE: Replace .gallery-placeholder divs with real <img> tags.
+           Example: <img src="../images/proj-001-final-1.jpg" alt="PCB top view" style="width:100%;height:260px;object-fit:cover;" /> -->
+
+      <div class="gallery-grid" id="gallery-final">
+        <div class="gallery-item" data-type="aerospace">
+          <div class="gallery-placeholder">
+            <span class="gallery-placeholder-label">[ FINAL PHOTO 1 ]</span>
+          </div>
+          <span class="gallery-caption">Final assembled PCB, top view</span>
+        </div>
+        <div class="gallery-item" data-type="aerospace">
+          <div class="gallery-placeholder">
+            <span class="gallery-placeholder-label">[ FINAL PHOTO 2 ]</span>
+          </div>
+          <span class="gallery-caption">Installed in rocket nose cone</span>
+        </div>
+        <div class="gallery-item" data-type="aerospace">
+          <div class="gallery-placeholder">
+            <span class="gallery-placeholder-label">[ FINAL PHOTO 3 ]</span>
+          </div>
+          <span class="gallery-caption">Altitude data from first flight</span>
+        </div>
+        <div class="gallery-item" data-type="aerospace">
+          <div class="gallery-placeholder">
+            <span class="gallery-placeholder-label">[ FINAL PHOTO 4 ]</span>
+          </div>
+          <span class="gallery-caption">PCB bottom — SMD components</span>
+        </div>
+      </div>
+
+      <div class="gallery-grid is-hidden" id="gallery-build">
+        <div class="gallery-item" data-type="aerospace">
+          <div class="gallery-placeholder">
+            <span class="gallery-placeholder-label">[ BUILD PHOTO 1 ]</span>
+          </div>
+          <span class="gallery-caption">KiCad schematic capture</span>
+        </div>
+        <div class="gallery-item" data-type="aerospace">
+          <div class="gallery-placeholder">
+            <span class="gallery-placeholder-label">[ BUILD PHOTO 2 ]</span>
+          </div>
+          <span class="gallery-caption">PCB layout — 2-layer board</span>
+        </div>
+        <div class="gallery-item" data-type="aerospace">
+          <div class="gallery-placeholder">
+            <span class="gallery-placeholder-label">[ BUILD PHOTO 3 ]</span>
+          </div>
+          <span class="gallery-caption">Reflow soldering process</span>
+        </div>
+        <div class="gallery-item" data-type="aerospace">
+          <div class="gallery-placeholder">
+            <span class="gallery-placeholder-label">[ BUILD PHOTO 4 ]</span>
+          </div>
+          <span class="gallery-caption">Bench testing with logic analyzer</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 — DOCUMENTS -->
+    <!-- UPDATE: Replace href="#" with actual file paths, e.g. href="../docs/schematic.pdf"
+         Supported document types: PDF, DWG, STEP, ZIP, CSV, etc.
+         To add a document: duplicate a .doc-item block below. -->
+    <section class="proj-section">
+      <div class="proj-section-label">// 03 — DOCUMENTS</div>
+      <div class="doc-list">
+
+        <a href="#" class="doc-item">
+          <div class="doc-icon">PDF</div>
+          <div class="doc-info">
+            <span class="doc-name">Schematic_v1.2.pdf</span>
+            <span class="doc-desc">Full electrical schematic — KiCad export</span>
+          </div>
+          <span class="doc-action">DOWNLOAD ↓</span>
+        </a>
+
+        <a href="#" class="doc-item">
+          <div class="doc-icon">PCB</div>
+          <div class="doc-info">
+            <span class="doc-name">PCB_Layout.kicad_pcb</span>
+            <span class="doc-desc">KiCad PCB layout file — 2-layer</span>
+          </div>
+          <span class="doc-action">DOWNLOAD ↓</span>
+        </a>
+
+        <a href="#" class="doc-item">
+          <div class="doc-icon">STP</div>
+          <div class="doc-info">
+            <span class="doc-name">Enclosure_Mount.step</span>
+            <span class="doc-desc">STEP file for 3D-printed nose cone mount</span>
+          </div>
+          <span class="doc-action">DOWNLOAD ↓</span>
+        </a>
+
+        <a href="#" class="doc-item">
+          <div class="doc-icon">ZIP</div>
+          <div class="doc-info">
+            <span class="doc-name">firmware_v0.9.zip</span>
+            <span class="doc-desc">STM32 firmware source — C / PlatformIO</span>
+          </div>
+          <span class="doc-action">DOWNLOAD ↓</span>
+        </a>
+
+        <!-- PLACEHOLDER: Remove this block when you have real documents -->
+        <div class="doc-placeholder">
+          <p>Replace the links above with paths to your actual files.<br />
+          Add or remove .doc-item blocks as needed.</p>
+        </div>
+
+      </div>
+    </section>
+
+  </div><!-- /proj-content -->
+
+  <!-- FOOTER NAV -->
+  <!-- UPDATE: Update these links to point to adjacent project pages -->
+  <nav class="proj-footer-nav">
+    <div class="proj-footer-nav-inner">
+      <a href="../index.html" class="proj-nav-btn">
+        <span class="proj-nav-direction">← BACK</span>
+        <span class="proj-nav-title">All Projects</span>
+      </a>
+      <a href="project-template.html" class="proj-nav-btn next">
+        <span class="proj-nav-direction">NEXT →</span>
+        <span class="proj-nav-title">Thrust Test Stand</span>
+      </a>
+    </div>
+  </nav>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <a href="../index.html" class="footer-logo">DYLAN PETERS</a>
+      <span class="footer-copy">Hosted on GitHub Pages</span>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/project.js"></script>
+</body>
+</html>
